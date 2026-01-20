@@ -24,5 +24,15 @@ namespace task1
         {
             Console.WriteLine($"Brand: {Brand}\nModel: {Model}\nYear: {Year}\nPrice:{Price}");
         }
+        public virtual double CalculateTax()
+        {
+            return Price * 0.01;
+        }
+        public virtual double GetMaxSpeed()
+        {
+            return 100;
+        }
+
     }
+
 }
