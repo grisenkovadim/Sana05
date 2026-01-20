@@ -17,7 +17,7 @@ public Motorcycle(string brand, string model, int year, double price, double eng
         }
 public  override void DisplayInfo()
         {
-            Console.WriteLine($"Мотоцикл:{Brand} {Model} {Year}\nЦіна:{Price}Обєм двигнуа{EngineVolume}\nМаксимальна швидкість:{GetMaxSpeed()}\nТранспортний податок:{CalculateTax()}");
+            Console.WriteLine($"Мотоцикл:{Brand} {Model} {Year}\nЦіна:{Price}\n Обєм двигнуа: {EngineVolume}\nМаксимальна швидкість:{GetMaxSpeed()}\nТранспортний податок:{CalculateTax()}");
         }
         public override double CalculateTax()
         {
