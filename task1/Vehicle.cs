@@ -6,7 +6,23 @@ using System.Threading.Tasks;
 
 namespace task1
 {
-    internal class Vehicle
+    public class Vehicle 
     {
+        public string Brand;
+        public string Model;
+        public int Year;
+        public double Price;
+        public Vehicle(string brand, string model, int year, double price)
+        {
+            Brand = brand;
+            Model = model;
+            Year = year;
+            Price = price;
+
+        }
+        public virtual void DisplayInfo()
+        {
+            Console.WriteLine($"Brand: {Brand}\nModel: {Model}\nYear: {Year}\nPrice:{Price}");
+        }
     }
 }
